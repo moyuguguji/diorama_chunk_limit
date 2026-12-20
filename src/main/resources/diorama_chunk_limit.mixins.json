@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.dioramachunklimit.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MapScreenMixin",
+    "MapViewportMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
