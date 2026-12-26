@@ -6,7 +6,7 @@
 
 ## 中文简介
 
-适用于 **Minecraft 1.21.1 (NeoForge 21.1.267)** 的 **[Diorama](https://modrinth.com/mod/diorama)**（[CurseForge](https://www.curseforge.com/minecraft/mc-mods/diorama)）附属模组。
+适用于 **Minecraft 1.21.1 (NeoForge 21.1.267)** 的 **[Diorama](https://modrinth.com/mod/diorama-map)**（[GitHub](https://github.com/SunkenInTime/minecraft-orthogonal-map) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/diorama)）附属模组。
 
 ### 主要功能
 - **大地图可见区块限制**：利用 Diorama 原生迷雾遮罩（fog mask），限制全屏大地图上显示的区块范围（例如玩家周围 3×3 区块）。
@@ -31,7 +31,7 @@ MIT License
 
 ## English
 
-An addon mod for **[Diorama](https://modrinth.com/mod/diorama)** ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/diorama)) on **Minecraft 1.21.1 (NeoForge 21.1.267)**.
+An addon mod for **[Diorama](https://modrinth.com/mod/diorama-map)** ([GitHub](https://github.com/SunkenInTime/minecraft-orthogonal-map) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/diorama)) on **Minecraft 1.21.1 (NeoForge 21.1.267)**.
 
 ### Key Features
 - **Fullscreen Map Chunk Restriction**: Restricts which chunks are displayed on the fullscreen big map using Diorama's native fog mask (e.g., 3×3 chunks around the player).
